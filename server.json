@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.mirvio/cloud-video-tools",
+  "title": "Mirvio Cloud Video & Audio Tools",
+  "description": "Hosted stateless Streamable HTTP MCP server (7 MCP tools, 9 cloud video/audio operations) for Mirvio ad-creative processing: reframe, compress, metadata replacement, Creative Mesh, Audio Mesh, thumbnails, audio split, and video/audio join. 5 free cloud outputs (no card); paid plans billed exclusively via Whop.",
+  "version": "1.1.1",
+  "websiteUrl": "https://mirvio.ai/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mirvio.ai/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Personal Mirvio MCP bearer token (Bearer <MIRVIO_MCP_TOKEN>) created in Account settings. Up to 10 active tokens per account; OAuth-only clients are not supported.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
