@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.mirvio/cloud-video-tools",
   "title": "Mirvio Cloud Video & Audio Tools",
-  "description": "Hosted stateless Streamable HTTP MCP server (7 MCP tools, 9 cloud video/audio operations) for Mirvio ad-creative processing: reframe, compress, metadata replacement, Creative Mesh, Audio Mesh, thumbnails, audio split, and video/audio join. 5 free cloud outputs (no card); paid plans billed exclusively via Whop.",
-  "version": "1.1.1",
+  "description": "Hosted stateless Streamable HTTP MCP server (8 MCP tools, 9 cloud video/audio operations) for Mirvio ad-creative processing and SwipeHarbor → Mirvio remake planning: reframe, compress, metadata replacement, Creative Mesh, Audio Mesh, thumbnails, audio split, video/audio join, and prepare_swipeharbor_remake_plan. Backed by 12-network /ad-specs.json and 59 zero-upload browser tools. 5 free cloud outputs (no card); paid plans billed exclusively via Whop.",
+  "version": "1.2.0",
   "websiteUrl": "https://mirvio.ai/mcp",
   "remotes": [
     {
