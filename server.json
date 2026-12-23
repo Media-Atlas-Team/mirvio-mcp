@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Personal Mirvio MCP bearer token (Bearer <MIRVIO_MCP_TOKEN>) created in Account settings. Up to 10 active tokens per account; OAuth-only clients are not supported.",
+          "description": "Personal Mirvio MCP bearer token (Bearer <MIRVIO_MCP_TOKEN>) created at https://mirvio.ai/account. Up to 10 active tokens per account; OAuth-only clients are not supported.",
           "isRequired": true,
           "isSecret": true
         }

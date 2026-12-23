@@ -2,13 +2,16 @@ runtime: remote
 url: https://mirvio.ai/api/mcp
 transport: streamable-http
 name: Mirvio Cloud Video & Audio Tools
+version: 1.2.0
 description: >-
-  Stateless Hosted MCP server (8 MCP tools, 9 cloud video, audio, metadata &
-  hash operations) for direct-response ad creative batching, smart reframe,
-  metadata replacement, Creative Mesh, Audio Mesh, and SwipeHarbor remake
-  planning backed by Mirvio's 12-network /ad-specs.json and 59 zero-upload
-  browser tools.
+  Stateless Hosted MCP server at https://mirvio.ai/api/mcp (8 MCP tools, 9
+  cloud video, audio, metadata & hash operations) for direct-response ad
+  creative batching, smart reframe, metadata replacement, Creative Mesh, Audio
+  Mesh, and SwipeHarbor remake planning backed by Mirvio's 12-network
+  /ad-specs.json and 59+ zero-upload browser tools. Requires a personal Bearer
+  token created at https://mirvio.ai/account.
 homepage: https://mirvio.ai/mcp
+repository: https://github.com/Media-Atlas-Team/mirvio-mcp
 icon: https://mirvio.ai/favicon.ico
 categories:
   - media
@@ -28,7 +31,7 @@ auth:
   type: bearer
   header: Authorization
   prefix: "Bearer "
-  description: Personal Mirvio MCP bearer token (`MIRVIO_MCP_TOKEN`) created at https://mirvio.ai/account.
+  description: Personal Mirvio MCP bearer token (MIRVIO_MCP_TOKEN) created at https://mirvio.ai/account. POST https://mirvio.ai/api/mcp with Authorization header.
 examplePrompts:
   - "List all 9 Mirvio cloud video/audio operations and output costs using get_capabilities."
   - "Turn this SwipeHarbor winning Meta hook and CTA into a 12-network remake plan with safe-zone insets using prepare_swipeharbor_remake_plan."
