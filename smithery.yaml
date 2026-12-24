@@ -7,12 +7,13 @@ description: >-
   Stateless Hosted MCP server at https://mirvio.ai/api/mcp (8 MCP tools, 9
   cloud video, audio, metadata & hash operations) for direct-response ad
   creative batching, smart reframe, metadata replacement, Creative Mesh, Audio
-  Mesh, and SwipeHarbor remake planning backed by Mirvio's 12-network
-  /ad-specs.json and 59+ zero-upload browser tools. Requires a personal Bearer
-  token created at https://mirvio.ai/account.
+  Mesh, and SwipeHarbor remake planning backed by Mirvio's /ad-specs.json,
+  AppLovin / Axon video specs, and 62 zero-upload browser tools. Public
+  read-only initialize and tools/list discovery; tools/call uses a revocable
+  personal Bearer token created at https://mirvio.ai/account?tab=ai-mcp.
 homepage: https://mirvio.ai/mcp
 repository: https://github.com/Media-Atlas-Team/mirvio-mcp
-icon: https://mirvio.ai/favicon.ico
+icon: https://mirvio.ai/icon.svg
 categories:
   - media
   - marketing
@@ -22,6 +23,7 @@ tags:
   - creative-ops
   - ffmpeg
   - ad-specs
+  - applovin-axon
   - safe-zones
   - metadata-cleaner
   - hook-variation
@@ -31,9 +33,9 @@ auth:
   type: bearer
   header: Authorization
   prefix: "Bearer "
-  description: Personal Mirvio MCP bearer token (MIRVIO_MCP_TOKEN) created at https://mirvio.ai/account. POST https://mirvio.ai/api/mcp with Authorization header.
+  description: Optional for public read-only initialize/tools/list discovery; required revocable personal Bearer token (MIRVIO_MCP_TOKEN) for tools/call, created at https://mirvio.ai/account?tab=ai-mcp.
 examplePrompts:
   - "List all 9 Mirvio cloud video/audio operations and output costs using get_capabilities."
-  - "Turn this SwipeHarbor winning Meta hook and CTA into a 12-network remake plan with safe-zone insets using prepare_swipeharbor_remake_plan."
+  - "Turn this SwipeHarbor winning Meta or AppLovin Axon hook and CTA into a multi-network remake plan with safe-zone insets using prepare_swipeharbor_remake_plan."
   - "Queue a Creative Mesh batch combining 3 hooks, 2 bodies, and 2 CTAs with fresh metadata replacement."
   - "Reframe my uploaded 16:9 VSL clip into 9:16 Reels and 4:5 Meta Feed variants and extract 10 hook thumbnails."

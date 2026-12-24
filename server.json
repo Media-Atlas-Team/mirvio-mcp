@@ -2,13 +2,20 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.mirvio/cloud-video-tools",
   "title": "Mirvio Cloud Video & Audio Tools",
-  "description": "8 Hosted MCP tools & 9 cloud video/audio ad ops + 12-network /ad-specs.json & 59 browser tools.",
+  "description": "8 Hosted MCP tools & 9 cloud video/audio ad ops + /ad-specs.json & Axon specs. 5 free cloud outputs",
   "version": "1.2.0",
   "websiteUrl": "https://mirvio.ai/mcp",
   "repository": {
     "url": "https://github.com/Media-Atlas-Team/mirvio-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://mirvio.ai/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
@@ -16,8 +23,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Personal Mirvio MCP bearer token (Bearer <MIRVIO_MCP_TOKEN>) created at https://mirvio.ai/account. Up to 10 active tokens per account; OAuth-only clients are not supported.",
-          "isRequired": true,
+          "description": "Optional for public read-only initialize and tools/list discovery; required revocable personal Bearer token (Bearer <MIRVIO_MCP_TOKEN>) for tools/call, created at https://mirvio.ai/account?tab=ai-mcp.",
+          "isRequired": false,
           "isSecret": true
         }
       ]
