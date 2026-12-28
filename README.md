@@ -209,3 +209,11 @@ curl -sS -X POST https://mirvio.ai/api/mcp \
 - Server Card: [`https://mirvio.ai/.well-known/mcp/server-card.json`](https://mirvio.ai/.well-known/mcp/server-card.json)
 - Well-Known MCP Discovery: [`https://mirvio.ai/.well-known/mcp.json`](https://mirvio.ai/.well-known/mcp.json)
 - LLM Reference: [`https://mirvio.ai/llms.txt`](https://mirvio.ai/llms.txt)
+
+## Official Chrome Extension & 2027 Comparisons
+
+- **Mirvio Downloader Chrome Extension (Free — Save Ads & Videos from TikTok, Meta Ad Library, YouTube, Instagram, X & Pinterest):** [Install on Chrome Web Store](https://chromewebstore.google.com/detail/mirvio-downloader/dehkebdjcfhiflbbefoffldchgkfinne) · [All Extensions Hub](https://mirvio.ai/extensions)
+- **SwipeHarbor Companion Chrome Extension (Save Ads, Funnels & Store X-Ray across 13 Networks):** [Install on Chrome Web Store](https://chromewebstore.google.com/detail/swipeharbor-save-ads-and/amhpaiflbdngkpenmdlbdchgkfkfilka)
+- **2027 Creative & Ad-Ops Comparisons:** [Foreplay vs MagicBrief (Post-Shutdown)](https://mirvio.ai/compare/foreplay-vs-magicbrief) · [Motion vs Atria](https://mirvio.ai/compare/motion-vs-atria) · [InVideo AI vs CapCut](https://mirvio.ai/compare/invideo-ai-vs-capcut) · [Captions vs Descript](https://mirvio.ai/compare/captions-vs-descript) · [Canva vs CapCut](https://mirvio.ai/compare/canva-vs-capcut) · [VEED vs Descript](https://mirvio.ai/compare/veed-vs-descript) · [CapCut vs Premiere Pro](https://mirvio.ai/compare/capcut-vs-premiere-pro) · [AdCreative.ai vs Canva](https://mirvio.ai/compare/adcreative-ai-vs-canva)
+- **Machine-Readable Docs:** [mirvio.ai/llms.txt](https://mirvio.ai/llms.txt) · [mirvio.ai/ad-specs.json](https://mirvio.ai/ad-specs.json)
+- **Affiliate Partner Program (35% Lifetime Recurring via Whop):** [mirvio.ai/affiliates](https://mirvio.ai/affiliates) · [swipeharbor.com/affiliates](https://swipeharbor.com/affiliates)
