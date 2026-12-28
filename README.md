@@ -2,7 +2,7 @@
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-ai.mirvio%2Fcloud--video--tools%20v1.2.0-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/ai.mirvio%2Fcloud-video-tools/versions)
 [![Mirvio MCP connector](https://glama.ai/mcp/connectors/ai.mirvio/cloud-video-tools/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mirvio/cloud-video-tools)
-[![Mirvio Downloader v1.7.0](https://img.shields.io/badge/Chrome%20Extension-Mirvio%20Downloader%20v1.7.0-16a34a)](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)
+[![Mirvio Downloader v1.7.1](https://img.shields.io/badge/Chrome%20Extension-Mirvio%20Downloader%20v1.7.1-16a34a)](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)
 
 Official documentation, Official MCP Registry `server.json` manifest, `smithery.yaml` remote config, and client setup guide for **Mirvio Cloud Video & Audio Tools** (`ai.mirvio/cloud-video-tools`, **`v1.2.0`**), published by **Media Atlas**.
 
@@ -19,7 +19,7 @@ Official documentation, Official MCP Registry `server.json` manifest, `smithery.
 - **Official MCP Registry ID:** [`ai.mirvio/cloud-video-tools` (`v1.2.0`)](https://registry.modelcontextprotocol.io/v0.1/servers/ai.mirvio%2Fcloud-video-tools/versions)
 - **Glama Connector:** [https://glama.ai/mcp/connectors/ai.mirvio/cloud-video-tools](https://glama.ai/mcp/connectors/ai.mirvio/cloud-video-tools)
 - **Smithery Manifest:** [`smithery.yaml`](./smithery.yaml)
-- **Mirvio Downloader Chrome Extension (`v1.7.0`):** [Chrome Web Store (Direct Install)](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)
+- **Mirvio Downloader Chrome Extension (`v1.7.1`):** [Chrome Web Store (Direct Install)](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)
 - **Canonical Paid Video & Native Ad Specs:** [https://mirvio.ai/specs](https://mirvio.ai/specs) · [AppLovin / Axon Video Spec Checker (`/specs/applovin-axon-video`)](https://mirvio.ai/specs/applovin-axon-video) · Live JSON API [`https://mirvio.ai/ad-specs.json`](https://mirvio.ai/ad-specs.json)
 - **Zero-Upload Browser Tools (`62` live):** [https://mirvio.ai/tools](https://mirvio.ai/tools)
 - **LLM Reference & Pricing:** [`https://mirvio.ai/llms.txt`](https://mirvio.ai/llms.txt) · [Pricing (`/pricing`)](https://mirvio.ai/pricing) · [All-Access Bundle (`/bundle`)](https://mirvio.ai/bundle) · [Switch Playbooks (`/switch`)](https://mirvio.ai/switch)
@@ -58,9 +58,9 @@ Matches live `POST https://mirvio.ai/api/mcp` (`tools/list`, server `1.2.0`) and
 
 ---
 
-## Mirvio Downloader `v1.7.0`, Zero-Upload Browser Tools & `/ad-specs.json`
+## Mirvio Downloader `v1.7.1`, Zero-Upload Browser Tools & `/ad-specs.json`
 
-- **Mirvio Downloader `v1.7.0` ([Chrome Web Store](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)):** Direct MP4, WebM, and MOV saves with zero watermarks and no account required, plus browser-local Safe-Zone Overlay toggles (TikTok 9:16, IG Reels 9:16, YT Shorts 9:16, Meta Feed 4:5), local Video Spec Check (resolution, aspect ratio, H.264 odd-dimension trap, 5-network readiness), and 21 ad-tag/tracker/funnel labels.
+- **Mirvio Downloader `v1.7.1` ([Chrome Web Store](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)):** Direct MP4, WebM, and MOV saves with zero watermarks and no account required, plus browser-local Safe-Zone Overlay toggles (TikTok 9:16, IG Reels 9:16, YT Shorts 9:16, Meta Feed 4:5), local Video Spec Check (resolution, aspect ratio, H.264 odd-dimension trap, 5-network readiness), and 21 ad-tag/tracker/funnel labels.
 - **62 Zero-Upload Browser Tools ([`mirvio.ai/tools`](https://mirvio.ai/tools)):** 100% client-side, zero-login browser utilities powered by WebAssembly / `ffmpeg.wasm`, including:
   - [Video Ad Audit](https://mirvio.ai/tools/video-ad-audit) — placement checks, local ITU-R BS.1770 `-14 LUFS` loudness, bitrate envelope, and 0–5s Hook Frame Sheet PNG
   - [Video Masher](https://mirvio.ai/tools/video-masher) — batch-stitch up to 36 Hook × Body (× CTA) permutations locally with SHA-256 proof and ZIP export
@@ -217,3 +217,12 @@ curl -sS -X POST https://mirvio.ai/api/mcp \
 - **2027 Creative & Ad-Ops Comparisons:** [Foreplay vs MagicBrief (Post-Shutdown)](https://mirvio.ai/compare/foreplay-vs-magicbrief) · [Motion vs Atria](https://mirvio.ai/compare/motion-vs-atria) · [InVideo AI vs CapCut](https://mirvio.ai/compare/invideo-ai-vs-capcut) · [Captions vs Descript](https://mirvio.ai/compare/captions-vs-descript) · [Canva vs CapCut](https://mirvio.ai/compare/canva-vs-capcut) · [VEED vs Descript](https://mirvio.ai/compare/veed-vs-descript) · [CapCut vs Premiere Pro](https://mirvio.ai/compare/capcut-vs-premiere-pro) · [AdCreative.ai vs Canva](https://mirvio.ai/compare/adcreative-ai-vs-canva)
 - **Machine-Readable Docs:** [mirvio.ai/llms.txt](https://mirvio.ai/llms.txt) · [mirvio.ai/ad-specs.json](https://mirvio.ai/ad-specs.json)
 - **Affiliate Partner Program (35% Lifetime Recurring via Whop):** [mirvio.ai/affiliates](https://mirvio.ai/affiliates) · [swipeharbor.com/affiliates](https://swipeharbor.com/affiliates)
+
+---
+
+## Live Meta Ads Manager Bulk Uploader (`v25.0`) + Dual-SaaS Ecosystem (`2026-12-28`)
+
+- **Direct Meta Marketing API v25.0 Bulk Uploader ([`mirvio.ai/features/meta-bulk-uploader`](https://mirvio.ai/features/meta-bulk-uploader)):** Launch ad batches `PAUSED` with Advantage+ Creative `OPT_OUT` (via Day-1 System User Token or Facebook Login OAuth), import creatives directly from Google Drive share links (`file_url`), pull 1-click Mirvio Cloud Outputs (Creative Mesh / Video Masher / Reframe / Metadata Replacer), or export formula-safe 17-column Ads Manager CSVs — starting at **`$20/mo`** vs `$249–$599/mo` legacy uploaders ([AdManage.ai comparison](https://mirvio.ai/alternatives/admanage-alternative)).
+- **SwipeHarbor + Mirvio All-Access Bundle ([`mirvio.ai/bundle`](https://mirvio.ai/bundle)):** Combine Mirvio Studio + SwipeHarbor Pro (13 live ad networks, 1.77M+ indexed ads, 21 combined MCP tools) for **`$149/mo`**.
+- **Live Creator Discount Code:** Use **`CREATOR20`** at Whop checkout for **20% off every recurring payment**.
+- **35% Lifetime Recurring Affiliates ([`mirvio.ai/affiliates`](https://mirvio.ai/affiliates)):** Earn 35% lifetime recurring commission via Whop across Mirvio & SwipeHarbor.
