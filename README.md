@@ -21,13 +21,13 @@ Official documentation, Official MCP Registry `server.json` manifest, `smithery.
 - **Smithery Manifest:** [`smithery.yaml`](./smithery.yaml)
 - **Mirvio Downloader Chrome Extension (`v1.7.1`):** [Chrome Web Store (Direct Install)](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)
 - **Canonical Paid Video & Native Ad Specs:** [https://mirvio.ai/specs](https://mirvio.ai/specs) · [AppLovin / Axon Video Spec Checker (`/specs/applovin-axon-video`)](https://mirvio.ai/specs/applovin-axon-video) · Live JSON API [`https://mirvio.ai/ad-specs.json`](https://mirvio.ai/ad-specs.json)
-- **Zero-Upload Browser Tools (`62` live):** [https://mirvio.ai/tools](https://mirvio.ai/tools)
+- **Zero-Upload Browser Tools (`64` live) + Unified CapCut-Grade `/editor`:** [https://mirvio.ai/tools](https://mirvio.ai/tools)
 - **LLM Reference & Pricing:** [`https://mirvio.ai/llms.txt`](https://mirvio.ai/llms.txt) · [Pricing (`/pricing`)](https://mirvio.ai/pricing) · [All-Access Bundle (`/bundle`)](https://mirvio.ai/bundle) · [Switch Playbooks (`/switch`)](https://mirvio.ai/switch)
 - **Support:** `support@mirvio.ai` · `contact@mediaatl.as`
 
 ---
 
-## Hosted MCP Tools (`8` Tools / `9` Cloud Video, Metadata & Hash Operations)
+## Hosted MCP Tools (`9` Tools incl. `prepare_meta_bulk_batch` & Unified `/editor` Studio)
 
 Matches live `POST https://mirvio.ai/api/mcp` (`tools/list`, server `1.2.0`) and [`server.json`](./server.json):
 
@@ -58,10 +58,20 @@ Matches live `POST https://mirvio.ai/api/mcp` (`tools/list`, server `1.2.0`) and
 
 ---
 
+## All-in-One Browser CapCut Replacement (`/editor`) — Zero Watermarks
+
+Mirvio unifies multi-clip video editing, **1-Click Auto-Cut Silence** (jump cuts), **WYSIWYG Color Filters & Transitions**, **Built-In AI Auto-Captions** (all-clips Whisper transcription, 5 pro styles, inline word-timed cue editor, `.SRT`/`.VTT` import & export), **4-Track Visual Timeline** (`V1 Video`, `T1 Hook`, `C1 Subs`, `A1 Audio`), and **4-Channel Bulk Ad Launch** into one browser studio:
+
+- **Live Unified Editor:** [`https://mirvio.ai/editor`](https://mirvio.ai/editor)
+- **Feature Spec & Comparison vs CapCut / VEED / Descript / Kapwing:** [`https://mirvio.ai/features/video-editor`](https://mirvio.ai/features/video-editor) · [`https://mirvio.ai/alternatives/capcut-alternative`](https://mirvio.ai/alternatives/capcut-alternative) · [`https://mirvio.ai/compare/uniqvid`](https://mirvio.ai/compare/uniqvid)
+- **4-Channel Bulk Ad Launcher (Meta API v25.0 + TikTok / NewsBreak / AppLovin):** [`https://mirvio.ai/features/meta-bulk-uploader`](https://mirvio.ai/features/meta-bulk-uploader)
+
+---
+
 ## Mirvio Downloader `v1.7.1`, Zero-Upload Browser Tools & `/ad-specs.json`
 
 - **Mirvio Downloader `v1.7.1` ([Chrome Web Store](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)):** Direct MP4, WebM, and MOV saves with zero watermarks and no account required, plus browser-local Safe-Zone Overlay toggles (TikTok 9:16, IG Reels 9:16, YT Shorts 9:16, Meta Feed 4:5), local Video Spec Check (resolution, aspect ratio, H.264 odd-dimension trap, 5-network readiness), and 21 ad-tag/tracker/funnel labels.
-- **62 Zero-Upload Browser Tools ([`mirvio.ai/tools`](https://mirvio.ai/tools)):** 100% client-side, zero-login browser utilities powered by WebAssembly / `ffmpeg.wasm`, including:
+- **64 Zero-Upload Browser Tools ([`mirvio.ai/tools`](https://mirvio.ai/tools)):** 100% client-side, zero-login browser utilities powered by WebAssembly / `ffmpeg.wasm`, including:
   - [Video Ad Audit](https://mirvio.ai/tools/video-ad-audit) — placement checks, local ITU-R BS.1770 `-14 LUFS` loudness, bitrate envelope, and 0–5s Hook Frame Sheet PNG
   - [Video Masher](https://mirvio.ai/tools/video-masher) — batch-stitch up to 36 Hook × Body (× CTA) permutations locally with SHA-256 proof and ZIP export
   - [Script Diff](https://mirvio.ai/tools/script-diff) — Control (A) vs. Variant (B) VSL/UGC script comparator with isolated 0–5s Hook Window audit and WPM spoken-duration delta
@@ -70,7 +80,7 @@ Matches live `POST https://mirvio.ai/api/mcp` (`tools/list`, server `1.2.0`) and
 
 ---
 
-## Pricing & `$149/mo` 21-Tool All-Access Bundle (Whop Billing)
+## Pricing & `$149/mo` 22-Tool All-Access Bundle (Whop Billing)
 
 - **Mirvio Standalone ([`/pricing`](https://mirvio.ai/pricing)):**
   - **Free Tier:** **5 free cloud outputs (no card required)** + full 8-tool Hosted MCP access + all zero-upload browser tools.
@@ -78,7 +88,7 @@ Matches live `POST https://mirvio.ai/api/mcp` (`tools/list`, server `1.2.0`) and
   - **Pro:** **`$49/mo`** (`1,500` cloud outputs/month)
   - **Studio:** **`$99/mo`** (`5,000` cloud outputs/month)
   - *(Yearly billing includes 2 months free — 10 monthly payments.)*
-- **All-Access Bundle — `$149/mo` (`$1,490/yr`, save `$29.99/mo` via Whop at [`mirvio.ai/bundle`](https://mirvio.ai/bundle)):** Unifies **Mirvio Studio** (`$99/mo`, `5,000` cloud outputs/month, 8-tool Cloud MCP) with **[SwipeHarbor Pro](https://swipeharbor.com/plans)** (`$7` 3-day trial, then `$79.99/mo` standalone; 13 live ad networks including Meta and AppLovin / Axon, 13-tool Ad-Research MCP at [`Media-Atlas-Team/swipeharbor-mcp`](https://github.com/Media-Atlas-Team/swipeharbor-mcp)) for **21 combined Hosted MCP tools** under one subscription.
+- **All-Access Bundle — `$149/mo` (`$1,490/yr`, save `$29.99/mo` via Whop at [`mirvio.ai/bundle`](https://mirvio.ai/bundle)):** Unifies **Mirvio Studio** (`$99/mo`, `5,000` cloud outputs/month, 8-tool Cloud MCP) with **[SwipeHarbor Pro](https://swipeharbor.com/plans)** (`$7` 3-day trial, then `$79.99/mo` standalone; 13 live ad networks including Meta and AppLovin / Axon, 13-tool Ad-Research MCP at [`Media-Atlas-Team/swipeharbor-mcp`](https://github.com/Media-Atlas-Team/swipeharbor-mcp)) for **22 combined Hosted MCP tools** under one subscription.
 - **Affiliate Program:** **35% lifetime recurring commission** via Whop across Starter, Pro, Studio, and the `$149/mo` All-Access Bundle.
 
 ---
