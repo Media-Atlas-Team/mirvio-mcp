@@ -1,10 +1,10 @@
-# Mirvio Cloud Video & Audio Tools — Hosted MCP Server (`v1.2.0`)
+# Mirvio Cloud Video & Audio Tools — Hosted MCP Server (`v1.3.0`)
 
-[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-ai.mirvio%2Fcloud--video--tools%20v1.2.0-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/ai.mirvio%2Fcloud-video-tools/versions)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-ai.mirvio%2Fcloud--video--tools%20v1.3.0-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/ai.mirvio%2Fcloud-video-tools/versions)
 [![Mirvio MCP connector](https://glama.ai/mcp/connectors/ai.mirvio/cloud-video-tools/badges/score.svg)](https://glama.ai/mcp/connectors/ai.mirvio/cloud-video-tools)
 [![Mirvio Downloader v1.7.1](https://img.shields.io/badge/Chrome%20Extension-Mirvio%20Downloader%20v1.7.1-16a34a)](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)
 
-Official documentation, Official MCP Registry `server.json` manifest, `smithery.yaml` remote config, and client setup guide for **Mirvio Cloud Video & Audio Tools** (`ai.mirvio/cloud-video-tools`, **`v1.2.0`**), published by **Media Atlas**.
+Official documentation, Official MCP Registry `server.json` manifest, `smithery.yaml` remote config, and client setup guide for **Mirvio Cloud Video & Audio Tools** (`ai.mirvio/cloud-video-tools`, **`v1.3.0`**), published by **Media Atlas**.
 
 > **Endpoint & Authentication Summary:**
 > - **MCP JSON-RPC Endpoint (`POST`):** **`https://mirvio.ai/api/mcp`** (stateless Streamable HTTP; send `Accept: application/json, text/event-stream`).
@@ -16,7 +16,7 @@ Official documentation, Official MCP Registry `server.json` manifest, `smithery.
 
 - **MCP Endpoint (`POST`):** `https://mirvio.ai/api/mcp`
 - **MCP Docs (`GET`):** [https://mirvio.ai/mcp](https://mirvio.ai/mcp) · **Token Management:** [https://mirvio.ai/account?tab=ai-mcp](https://mirvio.ai/account?tab=ai-mcp)
-- **Official MCP Registry ID:** [`ai.mirvio/cloud-video-tools` (`v1.2.0`)](https://registry.modelcontextprotocol.io/v0.1/servers/ai.mirvio%2Fcloud-video-tools/versions)
+- **Official MCP Registry ID:** [`ai.mirvio/cloud-video-tools` (`v1.3.0`)](https://registry.modelcontextprotocol.io/v0.1/servers/ai.mirvio%2Fcloud-video-tools/versions)
 - **Glama Connector:** [https://glama.ai/mcp/connectors/ai.mirvio/cloud-video-tools](https://glama.ai/mcp/connectors/ai.mirvio/cloud-video-tools)
 - **Smithery Manifest:** [`smithery.yaml`](./smithery.yaml)
 - **Mirvio Downloader Chrome Extension (`v1.7.1`):** [Chrome Web Store (Direct Install)](https://chromewebstore.google.com/detail/mirvio-downloader-%E2%80%94-save/dehkebdjcfhiflbbefoffldchgkfinne)
@@ -226,3 +226,6 @@ curl -sS -X POST https://mirvio.ai/api/mcp \
 - **SwipeHarbor + Mirvio All-Access Bundle ([`mirvio.ai/bundle`](https://mirvio.ai/bundle)):** Combine Mirvio Studio + SwipeHarbor Pro (13 live ad networks, 1.77M+ indexed ads, 21 combined MCP tools) for **`$149/mo`**.
 - **Live Creator Discount Code:** Use **`CREATOR20`** at Whop checkout for **20% off every recurring payment**.
 - **35% Lifetime Recurring Affiliates ([`mirvio.ai/affiliates`](https://mirvio.ai/affiliates)):** Earn 35% lifetime recurring commission via Whop across Mirvio & SwipeHarbor.
+
+### New in `v1.3.0`: `prepare_meta_bulk_batch` (9th Hosted MCP Tool) + Post ID Social-Proof Cloner
+- **`prepare_meta_bulk_batch` (`readOnly: true`, free):** Let Claude, ChatGPT, or Cursor validate creative dimensions (catching odd H.264 sizes), normalize Google Drive share links, and generate a formula-safe RFC-4180 17-column Meta Ads Manager Bulk Import CSV + Ad Naming Manifest with `PAUSED` safety default and Advantage+ Creative `OPT_OUT` — paired with Mirvio's live **Post ID Social-Proof Cloner** (`POST /api/meta/clone-post-id`) and **Multi-Ratio Placement Auto-Grouper (`9:16` + `4:5` + `1:1`)** at [`mirvio.ai/meta-uploader`](https://mirvio.ai/meta-uploader).
