@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.mirvio/cloud-video-tools",
-  "title": "Mirvio Cloud Video & Audio Tools",
-  "description": "8 Hosted MCP tools & 9 cloud video/audio ad ops + /ad-specs.json & Axon specs. 5 free cloud outputs",
-  "version": "1.2.0",
-  "websiteUrl": "https://mirvio.ai/mcp",
+  "title": "Mirvio \u2014 Paid-Ad Video Editor, URL-to-Ads & Bulk Launcher",
+  "description": "Paid-ad creative OS: URL-to-12-Ad Andromeda packs, video editor, static studio & Meta bulk launcher",
+  "version": "1.4.0",
+  "websiteUrl": "https://mirvio.ai/for-agents",
   "repository": {
     "url": "https://github.com/Media-Atlas-Team/mirvio-mcp",
     "source": "github"
@@ -13,7 +13,9 @@
     {
       "src": "https://mirvio.ai/icon.svg",
       "mimeType": "image/svg+xml",
-      "sizes": ["any"]
+      "sizes": [
+        "any"
+      ]
     }
   ],
   "remotes": [
@@ -23,7 +25,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional for public read-only initialize and tools/list discovery; required revocable personal Bearer token (Bearer <MIRVIO_MCP_TOKEN>) for tools/call, created at https://mirvio.ai/account?tab=ai-mcp.",
+          "description": "Optional for zero-auth initialize, tools/list, mirvio_list_capabilities, mirvio_get_signup_handoff & mirvio_generate_andromeda_launch_pack; Bearer token (via RFC 8628 POST /api/agent/device/start or https://mirvio.ai/account) for cloud video & Meta bulk ops.",
           "isRequired": false,
           "isSecret": true
         }
