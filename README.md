@@ -62,7 +62,9 @@ Matches live `POST https://mirvio.ai/api/mcp` (`tools/list`, server `1.2.0`) and
 
 Mirvio unifies multi-clip video editing, **1-Click Auto-Cut Silence** (jump cuts), **WYSIWYG Color Filters & Transitions**, **Built-In AI Auto-Captions** (all-clips Whisper transcription, 5 pro styles, inline word-timed cue editor, `.SRT`/`.VTT` import & export), **4-Track Visual Timeline** (`V1 Video`, `T1 Hook`, `C1 Subs`, `A1 Audio`), and **4-Channel Bulk Ad Launch** into one browser studio:
 
-- **Live Unified Editor:** [`https://mirvio.ai/editor`](https://mirvio.ai/editor)
+- **Live CapCut Pro Video Editor (5-track V2 B-Roll, Canvas Drag, Brand Kit, Auto-Cut, AI Captions, Mic Voiceover):** [`https://mirvio.ai/editor`](https://mirvio.ai/editor)
+- **Live Paid-Ad Canva Static Studio (8 DR Templates, 4-Ratio ZIP, 15-Variant Batch Matrix):** [`https://mirvio.ai/design`](https://mirvio.ai/design) · [`https://mirvio.ai/features/static-ad-studio`](https://mirvio.ai/features/static-ad-studio)
+- **Live AI Gen Studio (Flux Ad Images, Bria BG Remover, Wan 5s B-Roll, Kokoro US Voiceover):** [`https://mirvio.ai/ai-studio`](https://mirvio.ai/ai-studio) · [`https://mirvio.ai/features/ai-ad-generator`](https://mirvio.ai/features/ai-ad-generator)
 - **Feature Spec & Comparison vs CapCut / VEED / Descript / Kapwing:** [`https://mirvio.ai/features/video-editor`](https://mirvio.ai/features/video-editor) · [`https://mirvio.ai/alternatives/capcut-alternative`](https://mirvio.ai/alternatives/capcut-alternative) · [`https://mirvio.ai/compare/uniqvid`](https://mirvio.ai/compare/uniqvid)
 - **4-Channel Bulk Ad Launcher (Meta API v25.0 + TikTok / NewsBreak / AppLovin):** [`https://mirvio.ai/features/meta-bulk-uploader`](https://mirvio.ai/features/meta-bulk-uploader)
 
